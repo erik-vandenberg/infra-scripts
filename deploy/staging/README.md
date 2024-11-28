@@ -1,3 +1,3 @@
 # Staging Deploy
-Helper scripts for staging environment deployments.
-See main infrastructure docs for production deployment procedures.
+Nginx configs moved to Ansible role `deploy-proxy`.
+Use `ansible-playbook -i inventory deploy-proxy.yml` instead.
